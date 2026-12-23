@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "target":"ES2023", "lib":["ES2023","DOM","DOM.Iterable"],
+    "module":"ESNext","moduleResolution":"Bundler","noEmit":true,
+    "noUnusedLocals":true,"noUnusedParameters":true,"strict":true,"skipLibCheck":true,"esModuleInterop":true,"jsx":"react-jsx",
+    "types":["node","vite/client"],"paths":{"@/*":["./src/renderer/*"]}
+  },
+  "include":["src","tests/*.ts","vite.config.ts"]
+}
